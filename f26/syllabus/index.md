@@ -66,8 +66,7 @@ The course grade will be based on the following:
 | Participation                         | 5%     |
 | Biweekly Standup with Instructor       | 10%    |
 | Biweekly Standup with TA               | 10%    |
-| Presentation Peer Review              | 5%     |
-| Draft Report                          | 5%    |
+| Draft Report                          | 10%    |
 | Final Report                          | 20%    |
 | Poster Presentation                   | 25%    |
 | Updated Personal Learning Objectives  | 5%     |

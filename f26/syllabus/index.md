@@ -142,6 +142,7 @@ We reserve the highest accolade, the 'A+' grade, for students who not only secur
 All grading disputes and regrading requests must be made within 7 days after the grade is released. No requests will be accepted after this deadline.
 
 **11635 Grades**
+
 Whereas final grades in 11-632 (Data Science Capstone) are calculated strictly from the points earned across all required activities and assignments, final grades in 11-635 (Data Science Capstone Research) reflect the overall quality of the research conducted by each team and are determined through combined recommendations from the instructors, mentors, and TAs.
 
 ## Attendance Policy
